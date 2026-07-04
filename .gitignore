@@ -1,0 +1,8 @@
+node_modules
+.vercel
+*.log
+dns-fix.js
+.env
+
+.vercel
+.env*

@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wedding Zone | Bengali Wedding Essentials</title>
+  <meta name="description" content="Wedding Zone sells Bengali wedding essentials including topor, annaprashan topor, bridal mukut, dorpon, gachkouto, kulo, kunke, sindoor kouto and customized wedding cards.">
+  <meta name="theme-color" content="#8f0712">
+  <script>
+    if (/Android/i.test(navigator.userAgent)) document.documentElement.classList.add("android-device");
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Inter:wght@400;600;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=cart-drawer-manual-20260602">
+</head>
+<body>
+  <div class="splash" id="splash">
+    <div class="splash-logo-wrap">
+      <img src="img/logo/logo png.PNG" alt="Wedding Zone logo" width="760" height="428" decoding="async">
+      <i></i><i></i><i></i><i></i><i></i><i></i>
+    </div>
+    <span>Wedding Zone</span>
+  </div>
+  <div class="blackout" id="blackout" hidden></div>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Wedding Zone home">
+      <img src="img/logo/logo png.PNG" alt="" width="76" height="44" decoding="async">
+      <span>Wedding Zone</span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#categories">Categories</a>
+      <a href="#shop">Shop</a>
+      <a href="#custom">Custom Card</a>
+      <a href="#accountPanel">Account</a>
+    </nav>
+    <div class="header-actions">
+      <button class="cart-button" id="cartButton" type="button" aria-label="Open cart"><b id="cartCount">0</b></button>
+      <button class="signin-button" id="signinButton" type="button">Sign in</button>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-logo" aria-hidden="true">
+        <div class="logo-particles">
+          <span></span><span></span><span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span><span></span>
+        </div>
+        <img src="img/logo/logo png.PNG" alt="" width="760" height="428" fetchpriority="high" decoding="async">
+      </div>
+      <div class="hero-copy">
+        <p class="kicker">Bengali wedding essentials</p>
+        <h1>Everything for the ritual, packed with joy.</h1>
+        <p>Shop topor, annaprashan topor, bridal mukut, dorpon, gachkouto, kulo, kunke, sindoor kouto and customized wedding cards from one festive store.</p>
+        <div class="hero-actions">
+          <a class="primary-button" href="#categories">Explore categories</a>
+          <button class="secondary-button" id="quickAddButton" type="button">Add wedding starter set</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="marquee" aria-label="Wedding Zone highlights">
+      <div><span>Topor</span><span>Annaprashan Topor</span><span>Bridal Mukut</span><span>Dorpon</span><span>Gachkouto</span><span>Kulo</span><span>Kunke</span><span>Sindoor Kouto</span><span>Wedding cards</span><span>Topor</span><span>Bridal Mukut</span><span>Dorpon</span></div>
+    </section>
+
+    <section class="categories-section" id="categories">
+      <div class="particle-field" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span><span></span>
+      </div>
+      <div class="section-heading">
+        <p class="kicker">Wedding moments</p>
+        <h2>Shop by wedding moment</h2>
+        <p>Each bubble opens a dedicated category page with matching essentials, pricing, and add-to-cart options.</p>
+      </div>
+      <div class="bubble-grid" id="categoryBubbles"></div>
+    </section>
+
+    <section class="category-page" id="categoryPage" hidden>
+      <button class="text-button" id="backToCategories" type="button">Back to homepage</button>
+      <div class="section-heading">
+        <p class="kicker" id="categoryKicker">Category</p>
+        <h2 id="categoryTitle">Products</h2>
+        <p id="categoryDescription"></p>
+      </div>
+      <div class="product-grid" id="categoryProducts"></div>
+    </section>
+
+    <section class="shop-section" id="shop">
+      <div class="section-heading">
+        <p class="kicker">Popular picks</p>
+        <h2>Wedding-ready essentials</h2>
+      </div>
+      <div class="product-grid" id="featuredProducts"></div>
+    </section>
+
+    <section class="custom-section" id="custom">
+      <div>
+        <p class="kicker">Make it personal</p>
+        <h2>Customized wedding card requests</h2>
+        <p>Share the names, date, theme, language preference, and budget. Wedding Zone will review the request from the admin panel.</p>
+      </div>
+      <form class="custom-form" id="customOrderForm">
+        <label>Card details
+          <textarea id="customDetails" required placeholder="Bride/groom names, date, colors, Bengali/English text, quantity"></textarea>
+        </label>
+        <div class="form-grid">
+          <label>Name <input id="customName" required placeholder="Full name"></label>
+          <label>Phone <input id="customPhone" required placeholder="9876543210"></label>
+        </div>
+        <label>Budget <input id="customBudget" required placeholder="Rs 5000"></label>
+        <label>Delivery address <textarea id="customAddress" required placeholder="House, street, city, PIN"></textarea></label>
+        <button class="primary-button full-width" type="submit">Submit custom card request</button>
+      </form>
+    </section>
+
+    <section class="account-panel" id="accountPanel" hidden>
+      <div class="section-heading"><p class="kicker">Account</p><h2>Your orders</h2></div>
+      <div class="account-summary"><p id="accountEmail"></p><button class="secondary-button" id="accountSignOutButton" type="button">Sign out</button></div>
+      <div class="orders-list" id="accountOrdersList"></div>
+    </section>
+
+    <section class="admin-panel" id="adminPanel" hidden>
+      <div class="section-heading"><p class="kicker">Admin</p><h2>Wedding Zone desk</h2></div>
+      <div class="admin-toolbar">
+        <button class="admin-tab active" type="button" data-admin-view="orders">Orders</button>
+        <button class="admin-tab" type="button" data-admin-view="custom">Custom cards</button>
+        <button class="secondary-button" type="button" id="adminSignOutButton">Log out</button>
+      </div>
+      <h3 id="adminSubtitle">Orders</h3>
+      <div class="orders-list" id="ordersList"></div>
+      <div class="orders-list" id="customOrdersList" hidden></div>
+    </section>
+  </main>
+
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart" aria-hidden="true">
+    <div class="drawer-header"><div><p class="kicker">Your basket</p><h2>Cart</h2></div><button class="close-button" id="closeCartButton" type="button">X</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-summary">
+      <div><span>Subtotal</span><strong id="subtotalText">Rs 0</strong></div>
+      <div><span>Delivery</span><strong id="deliveryText">Rs 100</strong></div>
+      <div class="total-row"><span>Total</span><strong id="totalText">Rs 0</strong></div>
+      <button class="primary-button full-width" id="checkoutButton" type="button">Checkout</button>
+    </div>
+  </aside>
+
+  <div class="overlay" id="overlay" hidden></div>
+
+  <dialog class="modal" id="authModal">
+    <form class="modal-card" id="authForm" method="dialog">
+      <button class="modal-close" type="button" data-close-modal>X</button>
+      <p class="kicker">Member account</p>
+      <h2 id="authTitle">Sign in</h2>
+      <div id="authCredentialsStep">
+        <label>Email <input type="email" id="emailInput" required placeholder="you@example.com"></label>
+        <label>Password <input type="password" id="passwordInput" required minlength="8" placeholder="8+ chars, upper, lower, number, special"></label>
+      </div>
+      <div id="authOtpStep" hidden>
+        <label>Email verification code <input id="otpInput" inputmode="numeric" maxlength="4" pattern="[0-9]{4}" placeholder="4 digit code"></label>
+      </div>
+      <button class="primary-button full-width" id="authSubmitButton" type="submit">Sign in</button>
+      <button class="auth-switch" id="authSwitchButton" type="button">Create account</button>
+      <p class="modal-note" id="authNote">Create an account with email verification to place and track orders.</p>
+    </form>
+  </dialog>
+
+  <dialog class="modal" id="checkoutModal">
+    <form class="modal-card" id="checkoutForm" method="dialog">
+      <button class="modal-close" type="button" data-close-modal>X</button>
+      <p class="kicker">Delivery</p>
+      <h2>Place order</h2>
+      <label>Name <input id="customerName" required placeholder="Full name"></label>
+      <label>Phone <input id="customerPhone" required placeholder="9876543210"></label>
+      <label>Address <textarea id="customerAddress" required placeholder="House, street, city, PIN"></textarea></label>
+      <label>Delivery area
+        <select id="deliveryArea">
+          <option value="kolkata" data-fee="100">Kolkata / nearby - Rs 100</option>
+          <option value="outside" data-fee="200">Outside Kolkata - Rs 200</option>
+        </select>
+      </label>
+      <div class="checkout-total">Payable now: <strong id="checkoutTotalText">Rs 0</strong></div>
+      <button class="primary-button full-width" type="submit">Pay securely and place order</button>
+    </form>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+  <script src="script.js?v=cart-drawer-manual-20260602"></script>
+</body>
+</html>
